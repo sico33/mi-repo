@@ -3,7 +3,7 @@
     "name": {
       "en-US": "Mi Repo TV Test"
     },
-    "timestamp": 1794946501171,
+    "timestamp": 1797827291281,
     "version": 40001,
     "address": "https://sico33.github.io/mi-repo/repo/",
     "description": {
@@ -142,47 +142,6 @@
         }
       ]
     },
-    "org.clipbox.player": {
-      "metadata": {
-        "name": {
-          "en-US": "ClipBox"
-        },
-        "summary": {
-          "en-US": "App para Android TV"
-        },
-        "description": {
-          "en-US": "Repositorio personal"
-        },
-        "categories": [
-          "Personal"
-        ],
-        "icon": {
-          "en-US": {
-            "name": "org.clipbox.player_icon.png",
-            "sha256": "b07b4a5144453062dc57f35e3d5ba724b5cffcf5768736438ebb44d8660b62b4",
-            "size": 16532
-          }
-        }
-      },
-      "versions": [
-        {
-          "file": {
-            "name": "ClipBox-1.6.3.1-Vip-ModByNF.apk",
-            "sha256": "8d9a47dba6d97d8cd9083cfea32dc60d1e01a3e43c1b2ed6681ac347af820e8f",
-            "size": 27753291
-          },
-          "versionCode": 1631,
-          "versionName": "1.6.3.1",
-          "manifest": {
-            "versionName": "1.6.3.1",
-            "versionCode": 1631,
-            "usesSdk": {
-              "minSdkVersion": 21
-            }
-          }
-        }
-      ]
-    },
     "jp.snowlife01.android.appkiller2": {
       "metadata": {
         "name": {
@@ -224,47 +183,6 @@
         }
       ]
     },
-    "com.community.mbox.tvN0F4C3": {
-      "metadata": {
-        "name": {
-          "en-US": "MovieBoxTV"
-        },
-        "summary": {
-          "en-US": "App para Android TV"
-        },
-        "description": {
-          "en-US": "Repositorio personal"
-        },
-        "categories": [
-          "Personal"
-        ],
-        "icon": {
-          "en-US": {
-            "name": "com.community.mbox.tvN0F4C3_icon.png",
-            "sha256": "8e72b44c07f1d62ebdf3c7754872c94d97d6c311bdad4a3b693d2320613e76a8",
-            "size": 53496
-          }
-        }
-      },
-      "versions": [
-        {
-          "file": {
-            "name": "MovieBoxTV-Premium-ModByNF.apk",
-            "sha256": "d085307a30f1d5c448f9681c0a4cae2b22c9695f6487a28655ca716d39166f30",
-            "size": 41183444
-          },
-          "versionCode": 50040018,
-          "versionName": "1.1.9.0820.04",
-          "manifest": {
-            "versionName": "1.1.9.0820.04",
-            "versionCode": 50040018,
-            "usesSdk": {
-              "minSdkVersion": 21
-            }
-          }
-        }
-      ]
-    },
     "tv.mxlmovies.app": {
       "metadata": {
         "name": {
@@ -299,47 +217,6 @@
           "manifest": {
             "versionName": "2.5.2-tvbox",
             "versionCode": 60,
-            "usesSdk": {
-              "minSdkVersion": 21
-            }
-          }
-        }
-      ]
-    },
-    "com.playtv.premium": {
-      "metadata": {
-        "name": {
-          "en-US": "PlayTV Premium"
-        },
-        "summary": {
-          "en-US": "App para Android TV"
-        },
-        "description": {
-          "en-US": "Repositorio personal"
-        },
-        "categories": [
-          "Personal"
-        ],
-        "icon": {
-          "en-US": {
-            "name": "com.playtv.premium_icon.png",
-            "sha256": "a6524bd9b8afbe995b1f62597b24cf6fac464f2d2150cb7e647c018525d1c885",
-            "size": 11276
-          }
-        }
-      },
-      "versions": [
-        {
-          "file": {
-            "name": "PlayTV+Premium_20.1.apk",
-            "sha256": "3cef461cf19ad92d87571be6c974f40574f1f72da5ca44965961f1d531dc9dba",
-            "size": 12213247
-          },
-          "versionCode": 201,
-          "versionName": "20.1",
-          "manifest": {
-            "versionName": "20.1",
-            "versionCode": 201,
             "usesSdk": {
               "minSdkVersion": 21
             }
@@ -429,10 +306,10 @@
         }
       ]
     },
-    "com.android.mgstxNF": {
+    "com.gm.xuper": {
       "metadata": {
         "name": {
-          "en-US": "Xuper Tv NF"
+          "en-US": "Xuper"
         },
         "summary": {
           "en-US": "App para Android TV"
@@ -445,24 +322,24 @@
         ],
         "icon": {
           "en-US": {
-            "name": "com.android.mgstxNF_icon.png",
-            "sha256": "99dacd33378d02bcfcfab03f1b74574d94d37f5410d0f642c836522f95359dbd",
-            "size": 46266
+            "name": "com.gm.xuper_icon.png",
+            "sha256": "c7f09606b7f23bc361d5201b2077aacc89518e199f2604ab2c0030c9c693f73e",
+            "size": 208811
           }
         }
       },
       "versions": [
         {
           "file": {
-            "name": "XuperTv-NF-v4.35.1-ModByNF.apk",
-            "sha256": "0b76f3891d858fa55b9ad6fffef4f47a4cdeee910f036d6b3322287130b9b333",
-            "size": 51374730
+            "name": "XuperTV_GM_v3.apk",
+            "sha256": "d20dce98115025ca0b1cfbe4004f13c33251e380ca15968ecc62c005de6bfb3a",
+            "size": 30555403
           },
-          "versionCode": 43501,
-          "versionName": "4.35.1",
+          "versionCode": 50200,
+          "versionName": "5.2.0",
           "manifest": {
-            "versionName": "4.35.1",
-            "versionCode": 43501,
+            "versionName": "5.2.0",
+            "versionCode": 50200,
             "usesSdk": {
               "minSdkVersion": 21
             }
