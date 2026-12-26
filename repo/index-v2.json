@@ -3,7 +3,7 @@
     "name": {
       "en-US": "Mi Repo TV Test"
     },
-    "timestamp": 1797827291281,
+    "timestamp": 1798329255178,
     "version": 40001,
     "address": "https://sico33.github.io/mi-repo/repo/",
     "description": {
@@ -224,6 +224,47 @@
         }
       ]
     },
+    "com.google.android.playtv.premium": {
+      "metadata": {
+        "name": {
+          "en-US": "PlayTV Premium"
+        },
+        "summary": {
+          "en-US": "App para Android TV"
+        },
+        "description": {
+          "en-US": "Repositorio personal"
+        },
+        "categories": [
+          "Personal"
+        ],
+        "icon": {
+          "en-US": {
+            "name": "com.google.android.playtv.premium_icon.png",
+            "sha256": "b14901373d8c8f9f3db058332cf98a4f8c235ba146016fadc9e730ae81d1fedd",
+            "size": 6751
+          }
+        }
+      },
+      "versions": [
+        {
+          "file": {
+            "name": "PlayTV_Premium_v30.0.apk",
+            "sha256": "f71cbeaf2dc5a745af55f3807facf8c27123ec5a080c72fa77b22187fb817894",
+            "size": 10542683
+          },
+          "versionCode": 300,
+          "versionName": "30.0",
+          "manifest": {
+            "versionName": "30.0",
+            "versionCode": 300,
+            "usesSdk": {
+              "minSdkVersion": 21
+            }
+          }
+        }
+      ]
+    },
     "ar.com.flow.radiosymusica": {
       "metadata": {
         "name": {
@@ -299,6 +340,47 @@
           "manifest": {
             "versionName": "1.24.1",
             "versionCode": 88,
+            "usesSdk": {
+              "minSdkVersion": 21
+            }
+          }
+        }
+      ]
+    },
+    "com.gm.telelatino": {
+      "metadata": {
+        "name": {
+          "en-US": "Tele Latino"
+        },
+        "summary": {
+          "en-US": "App para Android TV"
+        },
+        "description": {
+          "en-US": "Repositorio personal"
+        },
+        "categories": [
+          "Personal"
+        ],
+        "icon": {
+          "en-US": {
+            "name": "com.gm.telelatino_icon.png",
+            "sha256": "c7733cc165ea885efac68c28dc016ea77a19be7d4b3e46a4d77aa28c9d6ddea0",
+            "size": 133796
+          }
+        }
+      },
+      "versions": [
+        {
+          "file": {
+            "name": "Telelatino_GM_v2.3.apk",
+            "sha256": "ebce8e7e16e044e9f942b7148a9da439a1cdb4f565bf5764302c1a8589c7be63",
+            "size": 29313823
+          },
+          "versionCode": 54608,
+          "versionName": "5.46.8",
+          "manifest": {
+            "versionName": "5.46.8",
+            "versionCode": 54608,
             "usesSdk": {
               "minSdkVersion": 21
             }
